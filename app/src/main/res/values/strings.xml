@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">labb45</string>
+    <string name="edit_message">Введите запрос</string>
+</resources>
